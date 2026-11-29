@@ -1,0 +1,17 @@
+{
+  "name": "my_home",
+  "description": "예시: 남서향 아파트, 난간 패널 1.5kWp, ESS 2.5kWh",
+  "pv": [
+    {"name": "난간 패널", "kwp": 1.5, "tilt_deg": 90, "azimuth_deg": 225, "shading": 0.1}
+  ],
+  "wind": [],
+  "micro": [],
+  "battery": {"capacity_kwh": 2.56},
+  "tank": {"liters": 0},
+  "household": {"daily_kwh": 10.0, "saving_control": true},
+  "inverter_kw": 1.5,
+  "net_metering": false,
+  "standby_w": 5,
+  "capex_won": 5500000,
+  "subsidy_won": 800000
+}
