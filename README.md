@@ -7,3 +7,4 @@
 - [모든 발전 방식 목록과 올인원 장치 구조](docs/02-all-in-one-concept.md)
 - [공기와 열로 더 많이 만드는 방법 검토](docs/03-air-and-heat.md)
 - [유사 제품·특허 조사](docs/04-prior-art.md)
+- [제품 기획서: 하드웨어 스펙, 기능, 아키텍처](docs/05-product-plan.md)
