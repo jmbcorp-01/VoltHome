@@ -4,3 +4,4 @@
 
 ## 문서
 - [1단계: 최종 목표 사양서](docs/01-target-spec.md)
+- [모든 발전 방식 목록과 올인원 장치 구조](docs/02-all-in-one-concept.md)
