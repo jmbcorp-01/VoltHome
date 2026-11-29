@@ -8,3 +8,4 @@
 - [공기와 열로 더 많이 만드는 방법 검토](docs/03-air-and-heat.md)
 - [유사 제품·특허 조사](docs/04-prior-art.md)
 - [제품 기획서: 하드웨어 스펙, 기능, 아키텍처](docs/05-product-plan.md)
+- [가격 절감과 보조금 반영 계산](docs/06-pricing-and-subsidy.md)
